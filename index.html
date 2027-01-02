@@ -277,6 +277,38 @@ footer p{margin:0 0 6px}
 .qrbox{flex:none;display:flex;align-items:center;gap:14px}.qrbox img{background:#fff;border-radius:12px;padding:6px}.qrbox h3{margin:0 0 4px;font-size:16px;color:#fff}.qrbox p{margin:0}.qrbox .qru{font-size:12px;margin-top:4px;color:var(--b2)}
 @media(max-width:1500px){.qrbox{margin-right:76px}}
 @media(max-width:820px){.ftw{flex-direction:column;align-items:flex-start}.qrbox{margin:0 0 76px}}
+/* 고등학교 지도 */
+:root{--m0:light-dark(#dde3ec,#1a2b4d);--m1:light-dark(#cfe0fb,#24457f);--m2:light-dark(#9cc0f6,#2f5fb3);--m3:light-dark(#5f97ea,#4a86e0);--m4:light-dark(#2f6bd0,#8ab5f5)}
+#l-map h2{margin:0 0 6px;font-size:clamp(22px,3vw,28px);letter-spacing:-.01em}
+.hmt{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.hmt button,.hmc a{font:inherit;font-size:14px;font-weight:700;padding:7px 14px;border-radius:999px;border:1px solid var(--b4);background:var(--bg);color:var(--n);cursor:pointer;text-decoration:none}
+.hmt button[aria-pressed=true]{background:var(--b7);border-color:var(--b7);color:#fff}
+.hms{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.hms select,.hms input{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border-radius:12px;border:1px solid var(--b4);background:var(--bg);color:var(--n);max-width:100%}
+.hms input{flex:1 1 180px;min-width:0}
+.hmw{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
+.hmb{position:relative;border:1px solid var(--line);border-radius:18px;background:var(--p);padding:10px}
+.hmb svg{display:block;width:100%;height:auto;max-height:64vh}
+.hmp{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-weight:700;font-size:15px;margin:0 0 8px;padding:4px 6px 0}
+.hmp a{color:var(--b)}.hmp span{opacity:.6}
+.hmb path{fill-rule:evenodd;stroke:var(--bg);stroke-width:1.5;vector-effect:non-scaling-stroke;cursor:pointer;outline:none}
+.hmb path:hover,.hmb path:focus-visible{stroke:var(--b9);stroke-width:2.5}
+.hmb path[aria-current=true]{stroke:#f08a24;stroke-width:3.5}
+.hmb text{text-anchor:middle;dominant-baseline:central;pointer-events:none;font-weight:700;fill:var(--n);paint-order:stroke;stroke:var(--bg);stroke-linejoin:round}
+.hmb rect{fill:none;stroke:var(--b4);stroke-dasharray:6 5;vector-effect:non-scaling-stroke}
+.hmk{display:flex;align-items:center;gap:6px;font-size:13px;margin:8px 6px 2px;opacity:.85}.hmk i{width:22px;height:10px;border-radius:3px}
+.hmc{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.hmc a{font-size:13px;padding:5px 11px}.hmc a[aria-current=true]{background:var(--b7);color:#fff}
+.hml h3{margin:0 0 8px;font-size:21px;scroll-margin-top:80px}
+.hml h4{margin:18px 0 6px;font-size:16px;color:var(--b)}
+.hmn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.hmn li{padding:10px 4px;border-radius:12px;background:var(--p);border:1px solid var(--line);text-align:center;font-size:13px}.hmn b{display:block;font-size:20px}
+.hml details{border:1px solid var(--line);border-radius:12px;background:var(--p);margin-bottom:6px}
+.hml summary{cursor:pointer;padding:11px 14px;font-weight:700}.hml summary small{font-weight:600;color:var(--b);margin-left:6px}
+.hml summary:focus-visible,.hmt button:focus-visible,.hmc a:focus-visible,.hms :focus-visible{outline:2px solid var(--b4);outline-offset:2px}
+.hml dl{margin:0;padding:0 14px 12px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:15px}.hml dt{color:var(--b);font-weight:700}.hml dd{margin:0;overflow-wrap:anywhere}.hml dd a{color:var(--n)}
+.hmx{padding:12px 14px;border-radius:12px;background:var(--p);border:1px solid var(--line);font-size:15px}
+#l-map>.src{font-size:13px;opacity:.8;margin:14px 0 0}
+@media(max-width:860px){.hmw{grid-template-columns:minmax(0,1fr)}.hmb svg{max-height:none}}
 /* 10가지 질문 */
 .qz{max-width:760px;margin:0 auto}
 .qzc{padding:clamp(22px,4vw,40px);border-radius:24px;background:var(--p);border:1px solid var(--line);text-align:center}
@@ -306,7 +338,7 @@ footer p{margin:0 0 6px}
   <a class="t" href="#global" data-v="global">국외 필요 직업</a>
   <a class="t" href="#ai" data-v="ai">AI 대체 직업</a>
   <a class="t" href="#dictionary" data-v="dict">직업 사전</a>
-  <a class="t" href="#highschool" data-v="hs">고등학교 종류</a>
+  <a class="t" href="#highschool" data-v="hs">고등학교 정보</a>
 </div></nav>
 <div class="view" id="v-home">
   <section class="home band"><div class="wrap hg">
@@ -323,7 +355,7 @@ footer p{margin:0 0 6px}
     <a class="card" href="#global"><h3>국외 필요 직업</h3><p>다른 나라에서 일할 사람을 찾는 직업을 모았어.</p><span>들어가기 →</span></a>
     <a class="card" href="#ai"><h3>AI 대체 직업</h3><p>인공지능이 대신할 수 있는 일이 많은 직업 순위를 알아봐.</p><span>들어가기 →</span></a>
     <a class="card" href="#dictionary"><h3>직업 사전</h3><p>ㄱ부터 ㅎ까지 자음으로 직업을 찾고, 하는 일, 갈 수 있는 대학과 학과, 자격증을 알아봐.</p><span>들어가기 →</span></a>
-    <a class="card" href="#highschool"><h3>고등학교 종류</h3><p>일반고, 특성화고, 마이스터고, 특목고… 중학생이 곧 고를 고등학교 종류를 알아봐.</p><span>들어가기 →</span></a>
+    <a class="card" href="#highschool"><h3>고등학교 정보</h3><p>우리 동네에 어떤 고등학교가 있는지 지도에서 찾아보고, 고등학교 종류도 알아봐.</p><span>들어가기 →</span></a>
   </div></section>
   <section class="band mine"><div class="wrap">
     <h2>내가 담은 관심 직업</h2>
@@ -342,7 +374,7 @@ footer p{margin:0 0 6px}
 </div>
 <div class="view" id="v-quiz" hidden><section class="band soon"><div class="wrap"><h1>나에게 맞는 직업?</h1><p>재미로 해 보는 10가지 질문이야. 정답은 없으니까 떠오르는 대로 편하게 골라 봐. 네 답에 어울리는 직업을 추천해 줄게.</p></div></section><section class="band"><div class="wrap"><div class="qz" id="qz"></div></div></section></div>
 <div class="view" id="v-match" hidden><section class="band soon"><div class="wrap"><h1>특성에 맞는 직업</h1><p>어떤 직업이 나랑 어울릴지 궁금하지? 좋아하는 것, 성격, 관심 있는 주제로 골라 봐. 정답은 없으니까 마음 가는 대로 둘러봐.</p><div class="chipnav" id="mnav"></div></div></section><section class="band"><div class="wrap" id="l-match"></div></section></div>
-<div class="view" id="v-hs" hidden><section class="band soon"><div class="wrap"><h1 id="hsh">고등학교는 어떤 종류가 있을까?</h1><p id="hsp">중학교를 마치면 고등학교를 골라야 해. 우리나라 고등학교는 크게 네 가지로 나뉘어. 학교마다 무엇을 배우는지 알아보고, 내 관심 직업과 이어 봐.</p></div></section><section class="band"><div class="wrap"><div class="hsf" id="hsfor" hidden></div><div id="l-hs"></div></div></section></div>
+<div class="view" id="v-hs" hidden><section class="band soon"><div class="wrap"><h1 id="hsh">고등학교 정보</h1><p id="hsp">우리 동네에는 어떤 고등학교가 있을까? 지도에서 지역을 눌러 찾아보고, 아래에서 고등학교 종류도 알아봐.</p></div></section><section class="band"><div class="wrap"><div class="hsf" id="hsfor" hidden></div><div id="l-map"></div><div id="l-hs"></div></div></section></div>
 <div class="view" id="v-future" hidden><section class="band soon"><div class="wrap"><h1>미래 인기 직업</h1><p>앞으로 10년 동안 일자리가 늘어날 거라고 예상되는 직업이야. 한국고용정보원 같은 공공기관의 전망을 바탕으로 골랐어.</p></div></section><section class="band"><div class="wrap" id="l-future"></div></section></div>
 <div class="view" id="v-korea" hidden><section class="band soon"><div class="wrap"><h1>국내 필요 직업</h1><p>지금 우리나라에서 일할 사람이 부족하다고 공공 자료가 말하는 직업이야. 이 일을 할 사람이 더 필요해.</p></div></section><section class="band"><div class="wrap" id="l-korea"></div></section></div>
 <div class="view" id="v-global" hidden><section class="band soon"><div class="wrap"><h1>국외 필요 직업</h1><p>다른 나라에서 일할 사람을 찾고 있는 직업이야. 해외 취업을 돕는 월드잡플러스 등의 자료를 바탕으로 골랐어.</p></div></section><section class="band"><div class="wrap" id="l-global"></div></section></div>
@@ -786,14 +818,14 @@ function hsFor(id){
     if(h.n)b+=`<p class="cav"><b>꼭 알아 둬</b>${esc(h.n)}</p>`;
     if(j.path&&j.path[1])b+=`<p class="tip"><b>고등학교 때 해 보면 좋은 것</b>${j.path[1]}</p>`;
   }
-  if(!h)b+=`<p>이 직업은 아직 고등학교와의 연결을 따로 정리하지 않았어. 어느 고등학교에 가도 도전할 수 있으니, <a href="#highschool"><b>고등학교 종류</b></a>의 특성화고 학과 목록에서 비슷한 분야가 있는지 찾아보고, 일반고라면 고교학점제로 관련 과목을 골라 들어 봐.</p>`;
+  if(!h)b+=`<p>이 직업은 아직 고등학교와의 연결을 따로 정리하지 않았어. 어느 고등학교에 가도 도전할 수 있으니, <a href="#highschool"><b>고등학교 정보</b></a>의 특성화고 학과 목록에서 비슷한 분야가 있는지 찾아보고, 일반고라면 고교학점제로 관련 과목을 골라 들어 봐.</p>`;
   const m=j.c?(j.m||[]):[];
   if(m.length)b+=`<p class="tip"><b>대학에서는 이런 학과와 이어져 (커리어넷)</b></p><div class="chips">${m.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`;
   const src=j.c&&h?`출처: 커리어넷 '${esc(j.n)}' 직업정보(준비 방법), 고입정보포털 '전문교과Ⅱ 안내'. S_찐Job스가 두 자료를 보고 이어 본 거야. 학과 이름은 기준 학과라서 실제 학교마다 조금씩 달라.`:h&&h.k?`출처: 고입정보포털 '전문교과Ⅱ 안내'. 학과 이름은 거기 나온 기준 학과야. 실제 학교마다 학과 이름이 조금씩 달라.`:"";
   el.innerHTML=`<span class="tag">내가 고른 직업</span><h2>${esc(j.n)}${josa(j.n)} 되고 싶다면</h2>${b}${src?`<p class="src">${src}</p>`:""}${sbHtml(j.c?j.sb:SBC[j.id])}${back}`;
   el.hidden=false;
 }
-$("l-hs").innerHTML=`<div class="cards hsc">${HS.map(([t,s,d,w,ids])=>`<div class="card"><span class="tag">${s}</span><h3>${t}</h3><p>${d}</p><p class="w"><b>이런 친구에게</b>${w}</p>${ids.length?`<div class="mj">${ids.map(i=>`<a href="#${i}">${jn(i)}</a>`).join("")}</div>`:""}</div>`).join("")}</div>
+$("l-hs").innerHTML=`<div class="hsn" id="hs-kind"><h2>고등학교는 어떤 종류가 있을까?</h2><p class="td">우리나라 고등학교는 크게 네 가지로 나뉘어. 학교마다 무엇을 배우는지 알아보고, 내 관심 직업과 이어 봐.</p></div><div class="cards hsc">${HS.map(([t,s,d,w,ids])=>`<div class="card"><span class="tag">${s}</span><h3>${t}</h3><p>${d}</p><p class="w"><b>이런 친구에게</b>${w}</p>${ids.length?`<div class="mj">${ids.map(i=>`<a href="#${i}">${jn(i)}</a>`).join("")}</div>`:""}</div>`).join("")}</div>
 <p class="src">출처: <a href="https://www.hischool.go.kr" target="_blank" rel="noopener">고입정보포털(교육부·한국교육개발원)</a> '고등학교 유형' 안내를 바탕으로 쉽게 정리했어.</p>
 <div class="hsn" id="hs-dept"><h2>특성화고에는 어떤 학과가 있을까?</h2><p class="td">나라에서 정한 특성화고 교과는 17개 분야로 나뉘어. 분야마다 대표 학과(기준 학과)를 모아 봤어. 마이스터고도 이런 분야 가운데 하나를 깊이 배워. 실제 학교마다 학과 이름은 조금씩 달라.</p>
 <div class="tgg">${TG.map(([g,d,ks])=>`<div class="tg"><h3>${g}</h3><p>${d}</p><div class="chips">${ks.map(k=>`<span>${k}</span>`).join("")}</div></div>`).join("")}</div>
@@ -804,6 +836,67 @@ $("l-hs").innerHTML=`<div class="cards hsc">${HS.map(([t,s,d,w,ids])=>`<div clas
 <li><b>선택 과목은 세 가지</b>로 나뉘어(2022 개정 교육과정). <b>일반 선택</b>은 교과의 기초를 넓게 배우고, <b>진로 선택</b>은 관심 분야를 더 깊이 배우고, <b>융합 선택</b>은 여러 교과를 섞어 실생활에 써 보는 과목이야.</li>
 <li>학교마다 뽑는 방법과 일정이 달라. 원서를 쓰기 전에는 꼭 아래 공식 사이트에서 확인하고, 담임 선생님이나 진로 선생님과 상담해.</li></ul>
 <div class="og">${[[O.hi,"고등학교 입학 정보","유형별 고등학교 입학 전형을 볼 수 있어."],[O.si,"학교별 정보","가고 싶은 학교의 교육과정과 정보를 볼 수 있어."],[O.el,"고등학교 종류 설명","나라에서 정한 고등학교 종류를 쉽게 풀어 놓았어."],[O.hc,"고교학점제 시행","고교학점제가 어떻게 시행되는지 볼 수 있어."]].map(([o,t,d])=>`<a class="ol" href="${o[1]}" target="_blank" rel="noopener"><b>${o[0]}</b><span>${t}</span><small>${d}</small></a>`).join("")}</div></div>`;
+// 고등학교 지도: hsmap.json(tools\\hsmap.js). v=화면별 도형, a=지역별 학교 수[일반,특목,특성화,자율], n=지역 이름, s=학교[이름,종류,계열,설립,남녀,주소,홈페이지,지역 번호]. 주소 #school-<지역 번호>(시·도 2자리, 시·군·구 5자리, 행정동 10자리)
+const HT4=["일반고(인문계)","특목고","특성화고","자율고"],HE=["공립","사립","국립","그 밖"],HG=["남녀공학","남학교","여학교",""];
+let HM=null,hmState=0,hmCode="0",hmType=-1,hmQ="";
+function loadMap(){
+  if(hmState)return;hmState=1;
+  (window.HSMAP_DATA?Promise.resolve(window.HSMAP_DATA):fetch("hsmap.json").then(r=>{if(!r.ok)throw 0;return r.json()})).then(d=>{HM=d;hmState=2}).catch(()=>{hmState=-1}).then(()=>{if(!$("v-hs").hidden&&!$("l-map").hidden)drawMap(hmCode,hmCode!=="0")});
+}
+const hmCnt=c=>{const a=HM.a[c];return a?hmType<0?a[0]+a[1]+a[2]+a[3]:a[hmType]:0};
+const hmUp=c=>c.length>5?c.slice(0,5):c.length>2?c.slice(0,2):"0";
+const hmFull=c=>c==="0"?"전국":c.length===2?HM.n[c]:c.length===5?(HM.n[c]===HM.n[c.slice(0,2)]?"":HM.n[c.slice(0,2)]+" ")+HM.n[c]:hmFull(c.slice(0,5))+" "+HM.n[c];
+const hmHref=c=>c==="0"?"#highschool":"#school-"+c;
+// 세종처럼 시·군·구가 하나뿐이면 바로 그 안의 동을 보여 준다.
+const hmView=c=>{if(c.length>5)return c.slice(0,5);if(HM.v[c])return c;return Object.keys(HM.v).find(k=>k.length===5&&k.startsWith(c))||"0"};
+const hmSchool=s=>`<details><summary>${esc(s[0])}${s[2]?`<small>${HM.u[s[2]]}</small>`:""}</summary><dl><dt>종류</dt><dd>${HT4[s[1]]}${s[2]?" · "+HM.u[s[2]]:""}</dd><dt>학교</dt><dd>${[HE[s[3]],HG[s[4]]].filter(Boolean).join(" · ")}</dd><dt>주소</dt><dd>${esc(HM.n[s[7].slice(0,2)]+" "+s[5])}</dd>${s[6]?`<dt>누리집</dt><dd><a href="${esc(s[6])}" target="_blank" rel="noopener">학교 홈페이지 열기</a></dd>`:""}</dl></details>`;
+const hmGroups=L=>HT4.map((t,i)=>{const a=L.filter(s=>s[1]===i);return a.length?`<h4>${t} ${a.length}곳</h4>${a.map(hmSchool).join("")}`:""}).join("");
+function hmList(){
+  const c=hmCode,nm=hmFull(c),f=s=>hmType<0||s[1]===hmType,tn=hmType<0?"고등학교":HT4[hmType];
+  if(hmQ.length>1){const L=HM.s.filter(s=>s[0].replace(/\s/g,"").includes(hmQ.replace(/\s/g,"")));return `<h3 id="hmh" tabindex="-1">'${esc(hmQ)}' 찾은 결과 ${L.length}곳</h3>${L.length?L.slice(0,40).map(hmSchool).join("")+(L.length>40?'<p class="hmx">더 있어. 이름을 조금 더 길게 써 봐.</p>':""):'<p class="hmx">그런 이름의 고등학교를 찾지 못했어. 이름을 다시 확인해 봐.</p>'}`}
+  const a=HM.a[c]||[0,0,0,0],num=`<ul class="hmn">${["일반고","특목고","특성화고","자율고"].map((t,i)=>`<li><b>${a[i]}</b>${t}</li>`).join("")}</ul>`;
+  const L=c==="0"?[]:HM.s.filter(s=>s[7].startsWith(c)&&f(s)),head=`<h3 id="hmh" tabindex="-1">${esc(nm)} ${tn} ${hmCnt(c)}곳</h3>${num}`;
+  if(c==="0")return head+'<p class="hmx">지도에서 시·도를 누르면 그 지역이 크게 보여. 그다음 구나 시·군을 누르고, 동까지 들어가 봐.</p>';
+  if(c.length>5&&!L.length){const up=c.slice(0,5),O=HM.s.filter(s=>s[7].startsWith(up)&&f(s));return head+`<p class="hmx">이 동에는 ${hmType<0?"고등학교가":HT4[hmType]+"가"} 없어. 대신 ${esc(hmFull(up))}에 있는 학교를 보여 줄게.</p>`+hmGroups(O)}
+  if(c.length===2&&HM.v[c]&&L.length>60)return head+`<p class="hmx">학교가 많아서 한꺼번에 다 보여 주기는 어려워. 지도에서 구나 시·군을 눌러 봐.</p>`;
+  const un=c.length===5?L.filter(s=>s[7].length===5):[];
+  return head+hmGroups(L)+(un.length?`<p class="hmx">${un.map(s=>esc(s[0])).join(", ")}: 어느 동인지 정확히 확인하지 못해서 지도에는 동을 표시하지 않았어.</p>`:"");
+}
+function hmLabels(){
+  const svg=document.querySelector("#hmb svg");if(!svg||!svg.clientWidth)return;
+  const V=HM.v[hmView(hmCode)],k=Math.min(svg.clientWidth/V.w,svg.clientHeight/V.h)||1,px=innerWidth<600?11.5:13,fs=px/k,done=[];
+  svg.querySelector("g").innerHTML=V.k.map(x=>({x,c:hmCnt(x.id)})).filter(o=>hmView(hmCode).length<5||o.c).sort((a,b)=>(b.x.id===hmCode)-(a.x.id===hmCode)||b.c-a.c).map(({x,c})=>{
+    const n=HM.n[x.id].replace(/^(.+)시 (?=.+구$)/,"$1 "),w=Math.max(n.length*px*.95,String(c).length*px*.6)+6,hh=px*2.3,X=x.l[0]*k,Y=x.l[1]*k,b=[X-w/2,Y-hh/2,X+w/2,Y+hh/2];
+    if(done.some(d=>b[0]<d[2]&&b[2]>d[0]&&b[1]<d[3]&&b[3]>d[1]))return "";done.push(b);
+    return `<text x="${x.l[0]}" y="${x.l[1]}" font-size="${fs.toFixed(1)}" stroke-width="${(3/k).toFixed(1)}"><tspan x="${x.l[0]}" dy="-.55em">${esc(n)}</tspan><tspan x="${x.l[0]}" dy="1.1em">${c}</tspan></text>`}).join("");
+}
+function drawMap(code,stay){
+  const el=$("l-map");
+  if(!HM){hmCode=code;loadMap();el.innerHTML=`<h2>우리 동네 고등학교 찾기</h2><p class="td">${hmState<0?"학교 지도를 불러오지 못했어. 인터넷 연결을 확인하고 새로고침해 봐.":"학교 지도를 불러오는 중이야."}</p>`;return}
+  if(code!=="0"&&!HM.n[code])code="0";
+  const first=!$("hmb"),moved=code!==hmCode;if(moved)hmQ="";hmCode=code;
+  const vc=hmView(code),V=HM.v[vc],max=Math.max(1,...V.k.map(x=>hmCnt(x.id))),lv=n=>n?Math.min(4,1+Math.floor(3.999*Math.sqrt((n-1)/Math.max(1,max-1)))):0;
+  const sd=code==="0"?"":code.slice(0,2),sg=code.length>=5?code.slice(0,5):sd&&!HM.v[sd]?hmView(sd):"",opt=(L,cur,t)=>`<option value="">${t}</option>`+L.map(x=>`<option value="${x}"${x===cur?" selected":""}>${esc(HM.n[x])} (${hmCnt(x)})</option>`).join("");
+  const kids=k=>[...HM.v[k].k.map(x=>x.id)].sort((a,b)=>HM.n[a].localeCompare(HM.n[b],"ko",{numeric:true}));
+  const crumb=["0",sd,sd&&HM.v[sd]?sg:"",code.length>5?code:""].filter(Boolean);
+  el.innerHTML=`<h2>우리 동네 고등학교 찾기</h2><p class="td">지도에서 시·도 → 구·시·군 → 동 순서로 눌러 봐. 색이 진할수록 학교가 많아. 지도가 어려우면 아래 목록에서 골라도 돼.</p>
+  <div class="hmt" role="group" aria-label="학교 종류 고르기">${["전체",...HT4].map((t,i)=>`<button type="button" data-ht="${i-1}" aria-pressed="${hmType===i-1}">${t}</button>`).join("")}</div>
+  <div class="hms"><select data-hs="0" aria-label="시·도 고르기">${opt(HM.o,sd,"시·도")}</select>${sd&&HM.v[sd]?`<select data-hs="${sd}" aria-label="구·시·군 고르기">${opt(kids(sd),sg,"구·시·군")}</select>`:""}${sg?`<select data-hs="${sg}" aria-label="동 고르기">${opt(kids(sg),code.length>5?code:"","동·읍·면")}</select>`:""}<input type="search" id="hmq" value="${esc(hmQ)}" placeholder="학교 이름으로 찾기" aria-label="학교 이름으로 찾기" autocomplete="off"></div>
+  <div class="hmw"><div><div class="hmb" id="hmb"><p class="hmp">${crumb.map((x,i)=>i===crumb.length-1?`<b>${x==="0"?"전국":esc(HM.n[x])}</b>`:`<a href="${hmHref(x)}">${x==="0"?"전국":esc(HM.n[x])}</a><span aria-hidden="true">›</span>`).join("")}</p>
+  <svg viewBox="0 0 ${V.w} ${V.h}" role="group" aria-label="${esc(hmFull(vc))} 고등학교 지도">${V.k.map(x=>{const n=hmCnt(x.id);return `${x.x?`<rect x="${x.x[0]}" y="${x.x[1]}" width="${x.x[2]}" height="${x.x[3]}" rx="8"/>`:""}<path d="${x.p}" data-k="${x.id}" tabindex="0" role="button" aria-label="${esc(HM.n[x.id])} ${n}곳"${x.id===code?' aria-current="true"':""} style="fill:var(--m${lv(n)})"><title>${esc(HM.n[x.id])} ${n}곳</title></path>`}).join("")}<g></g></svg>
+  <div class="hmk"><i style="background:var(--m0)"></i>없음 <i style="background:var(--m1)"></i><i style="background:var(--m2)"></i><i style="background:var(--m3)"></i><i style="background:var(--m4)"></i>많음</div></div>
+  <div class="hmc" role="group" aria-label="지역 바로 고르기">${(vc==="0"?HM.o:kids(vc)).filter(x=>hmCnt(x)).map(x=>`<a href="${hmHref(x)}"${x===code?' aria-current="true"':""}>${esc(HM.n[x])} ${hmCnt(x)}</a>`).join("")}</div></div>
+  <div class="hml" id="hml" aria-live="polite">${hmList()}</div></div>
+  <p class="src">출처: 학교 정보 <a href="https://open.neis.go.kr" target="_blank" rel="noopener">나이스 교육정보 개방포털 '학교기본정보'</a>(교육부·시도교육청, ${esc(HM.g)}에 받음), 학교 위치 <a href="https://www.data.go.kr/data/15021148/standard.do" target="_blank" rel="noopener">공공데이터포털 '전국초중등학교위치표준데이터'</a>(한국교육시설안전원, ${esc(HM.ld)} 기준), 지도 <a href="https://sgis.kostat.go.kr" target="_blank" rel="noopener">통계청 통계지리정보서비스(SGIS)</a> 행정동 경계(공공누리 제1유형, 가공: <a href="https://github.com/vuski/admdongkor" target="_blank" rel="noopener">vuski/admdongkor</a>, CC BY 4.0, ${esc(HM.b)} 기준)를 단순하게 줄인 거야.<br>학교가 어느 동에 있는지는 학교 위치로 계산했어. 방송통신고, 대안학교 같은 각종학교, 특수학교는 들어 있지 않아. 동에 있는 학교라고 꼭 그 동 학생만 가는 건 아니고, 뽑는 방법과 지역은 학교마다 달라. 원서를 쓰기 전에는 <a href="https://www.hischool.go.kr" target="_blank" rel="noopener">고입정보포털</a>과 선생님께 꼭 확인해.</p>`;
+  hmLabels();
+  if(stay&&(first||moved)){const t=code.length>5&&innerWidth<=860?$("hmh"):el,y=t.getBoundingClientRect().top;if(first||y<60||y>innerHeight*.3)scrollTo({top:scrollY+y-76})}
+}
+{const go=c=>{const h=hmHref(c);if(location.hash!==h)location.hash=h},el=$("l-map");
+el.addEventListener("click",e=>{const p=e.target.closest("path[data-k]");if(p)return go(p.dataset.k);const b=e.target.closest("button[data-ht]");if(b){hmType=+b.dataset.ht;drawMap(hmCode);const n=el.querySelector(`[data-ht="${hmType}"]`);if(n)n.focus({preventScroll:true})}});
+el.addEventListener("keydown",e=>{const p=e.target.closest("path[data-k]");if(p&&(e.key==="Enter"||e.key===" ")){e.preventDefault();go(p.dataset.k)}});
+el.addEventListener("change",e=>{const s=e.target.closest("select[data-hs]");if(s)go(s.value||s.dataset.hs)});
+el.addEventListener("input",e=>{if(e.target.id==="hmq"){hmQ=e.target.value.trim();$("hml").innerHTML=hmList()}});
+let w=innerWidth;addEventListener("resize",()=>{if(w!==innerWidth){w=innerWidth;if(HM&&$("hmb"))hmLabels()}})}
 const KEY="seojin-saved";let saved=[];try{saved=JSON.parse(localStorage.getItem(KEY)||"[]").filter(id=>typeof id==="string")}catch(e){}
 function drawSaved(){
   const el=$("saved");
@@ -866,15 +959,16 @@ function route(){
   backUI();
 }
 function route0(){
-  const h=location.hash.slice(1),hsj=h.startsWith("highschool-")?h.slice(11):"",isJob=A.some(j=>j.id===h)||(h.startsWith("cn-")&&cnState===0),v=hsj?"hs":isJob?"dict":(V[h]||"home");
+  const h=location.hash.slice(1),hsj=h.startsWith("highschool-")?h.slice(11):"",hm=/^school-\d+$/.test(h)?h.slice(7):"",isJob=A.some(j=>j.id===h)||(h.startsWith("cn-")&&cnState===0),v=hsj||hm?"hs":isJob?"dict":(V[h]||"home");
   const hj=hsj&&(cnState===0||A.some(j=>j.id===hsj));
   hsFor(hsj);
-  $("l-hs").hidden=!!hj;$("hsh").textContent=hj?"이 직업과 이어지는 고등학교":HSH[0];
-  if(hj)$("hsp").innerHTML='일반고, 특성화고, 특목고, 자율고가 어떻게 다른지는 <a href="#highschool">고등학교 종류</a>에 따로 모아 뒀어.';else $("hsp").textContent=HSH[1];
+  $("l-hs").hidden=$("l-map").hidden=!!hj;$("hsh").textContent=hj?"이 직업과 이어지는 고등학교":HSH[0];
+  if(hj)$("hsp").innerHTML='일반고, 특성화고, 특목고, 자율고가 어떻게 다른지는 <a href="#highschool">고등학교 정보</a>에 따로 모아 뒀어.';else $("hsp").textContent=HSH[1];
   document.querySelectorAll(".view").forEach(el=>el.hidden=el.id!=="v-"+v);
   document.querySelectorAll(".tabs a.t").forEach(a=>a.dataset.v===(hj?"dict":v)?(a.setAttribute("aria-current","page"),a.scrollIntoView({inline:"nearest",block:"nearest"})):a.removeAttribute("aria-current"));
   if(v==="dict"){if(isJob){if(!job||job.id!==h)if(A.some(j=>j.id===h))pick(h,false);else{pick(J.find(j=>j.k==="ㄱ").id,false);history.replaceState({d:navD},"","#"+h)}}else pick(job?job.id:J.find(j=>j.k==="ㄱ").id,false)}
-  if(!isJob)scrollTo(0,0);
+  if(v==="hs"&&!hj)drawMap(hm||"0",!!hm);
+  if(!isJob&&!hm)scrollTo(0,0);
   if(v==="home")countJobs();
 }
 function countJobs(){
